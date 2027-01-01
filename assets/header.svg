@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" role="img" aria-label="김상우 — 풀스택 개발자 · AI 에이전트 기반 개발">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" role="img" aria-label="AI Agent · Full-Stack Developer">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1022"/><stop offset="1" stop-color="#16244d"/></linearGradient><linearGradient id="name" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
   <stop offset="0" stop-color="#60a5fa"/><stop offset="0.5" stop-color="#2dd4bf"/><stop offset="1" stop-color="#a78bfa"/>
   <animateTransform attributeName="gradientTransform" type="translate" values="-0.5 0;0.5 0;-0.5 0" dur="8s" repeatCount="indefinite"/></linearGradient>
@@ -22,8 +22,8 @@
   <path d="M 0 205 Q 105 191 210 205 T 420 205 Q 525 191 630 205 T 840 205 Q 945 191 1050 205 T 1260 205 Q 1365 191 1470 205 T 1680 205 L 1680 250 L 0 250 Z" fill="#1d4ed8" opacity="0.35"><animateTransform attributeName="transform" type="translate" values="0 0;-840 0" dur="14s" repeatCount="indefinite"/></path>
   <path d="M 0 218 Q 105 208 210 218 T 420 218 Q 525 208 630 218 T 840 218 Q 945 208 1050 218 T 1260 218 Q 1365 208 1470 218 T 1680 218 L 1680 250 L 0 250 Z" fill="#0d9488" opacity="0.35"><animateTransform attributeName="transform" type="translate" values="-840 0;0 0" dur="10s" repeatCount="indefinite"/></path>
   <path d="M 0 232 Q 105 224 210 232 T 420 232 Q 525 224 630 232 T 840 232 Q 945 224 1050 232 T 1260 232 Q 1365 224 1470 232 T 1680 232 L 1680 250 L 0 250 Z" fill="#0b1022" opacity="0.9"><animateTransform attributeName="transform" type="translate" values="0 0;-840 0" dur="18s" repeatCount="indefinite"/></path>
-  <text x="48" y="70" class="a d1" font-size="14" font-weight="700" letter-spacing="3" fill="#93c5fd">AI AGENT · FULL-STACK DEVELOPER</text>
-  <text x="46" y="128" class="a d2" font-size="52" font-weight="800" fill="url(#name)">김상우 <tspan font-size="30" font-weight="700" fill="#e2e8f0" dx="6">Sangwoo Kim</tspan></text>
-  <text x="48" y="166" class="a d3" font-size="18" fill="#cbd5e1">설계부터 배포·운영까지, AI 에이전트와 함께 실서비스를 만듭니다</text>
+  <text x="48" y="70" class="a d1" font-size="14" font-weight="700" letter-spacing="3" fill="#93c5fd">HELLO, WORLD — @xiexiehanoi</text>
+  <text x="46" y="128" class="a d2" font-size="50" font-weight="800" fill="url(#name)">AI Agent <tspan fill="#e2e8f0" font-weight="700">Full-Stack Developer</tspan></text>
+  <text x="48" y="166" class="a d3" font-size="18" fill="#cbd5e1">설계부터 배포·운영까지, AI 에이전트와 함께 서비스를 만듭니다</text>
 </g>
 </svg>

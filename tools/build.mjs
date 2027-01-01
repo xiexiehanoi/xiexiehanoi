@@ -21,6 +21,8 @@ let seed = 7;
 const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
 
 const W = 840;
+const SERVICES = D.projects.filter((p) => p.group === 'product').length; // AI 기능이 들어간 서비스
+const SITES = D.projects.filter((p) => p.group === 'web').length; // 랜딩·브랜드 사이트
 const BG = `<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1022"/><stop offset="1" stop-color="#16244d"/></linearGradient>`;
 const GRAD_TEXT = (id) => `<linearGradient id="${id}" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
   <stop offset="0" stop-color="#60a5fa"/><stop offset="0.5" stop-color="#2dd4bf"/><stop offset="1" stop-color="#a78bfa"/>
@@ -41,7 +43,7 @@ const GRAD_TEXT = (id) => `<linearGradient id="${id}" x1="0" y1="0" x2="1" y2="0
     return `<path d="${d}" fill="${color}" opacity="${op}"><animateTransform attributeName="transform" type="translate" values="${rev ? `-${W} 0;0 0` : `0 0;-${W} 0`}" dur="${dur}s" repeatCount="indefinite"/></path>`;
   };
   save('header.svg', `
-<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(D.name)} — ${esc(D.title)}">
+<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="AI Agent · Full-Stack Developer">
 <defs>${BG}${GRAD_TEXT('name')}
   <radialGradient id="b1"><stop offset="0" stop-color="#3b82f6" stop-opacity=".55"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
   <radialGradient id="b2"><stop offset="0" stop-color="#14b8a6" stop-opacity=".45"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
@@ -63,9 +65,9 @@ const GRAD_TEXT = (id) => `<linearGradient id="${id}" x1="0" y1="0" x2="1" y2="0
   ${wave(205, 14, '#1d4ed8', 0.35, 14, false)}
   ${wave(218, 10, '#0d9488', 0.35, 10, true)}
   ${wave(232, 8, '#0b1022', 0.9, 18, false)}
-  <text x="48" y="70" class="a d1" font-size="14" font-weight="700" letter-spacing="3" fill="#93c5fd">AI AGENT · FULL-STACK DEVELOPER</text>
-  <text x="46" y="128" class="a d2" font-size="52" font-weight="800" fill="url(#name)">${esc(D.name)} <tspan font-size="30" font-weight="700" fill="#e2e8f0" dx="6">Sangwoo Kim</tspan></text>
-  <text x="48" y="166" class="a d3" font-size="18" fill="#cbd5e1">설계부터 배포·운영까지, AI 에이전트와 함께 실서비스를 만듭니다</text>
+  <text x="48" y="70" class="a d1" font-size="14" font-weight="700" letter-spacing="3" fill="#93c5fd">HELLO, WORLD — @xiexiehanoi</text>
+  <text x="46" y="128" class="a d2" font-size="50" font-weight="800" fill="url(#name)">AI Agent <tspan fill="#e2e8f0" font-weight="700">Full-Stack Developer</tspan></text>
+  <text x="48" y="166" class="a d3" font-size="18" fill="#cbd5e1">설계부터 배포·운영까지, AI 에이전트와 함께 서비스를 만듭니다</text>
 </g>
 </svg>`);
 }
@@ -74,7 +76,7 @@ const GRAD_TEXT = (id) => `<linearGradient id="${id}" x1="0" y1="0" x2="1" y2="0
 {
   const H = 64, FS = 20, X0 = 112;
   const lines = [
-    `${D.stats.find((s) => s.label.includes('실서비스')).value.replace('개', '')}개 실서비스를 설계부터 배포·운영까지`,
+    `AI 서비스 ${SERVICES}개 · 랜딩 ${SITES}개를 설계부터 배포·운영까지`,
     'Next.js · TypeScript · Supabase · Flutter',
     'Claude Code·Codex로 만들고, 테스트로 검증합니다',
     '의료 · 커머스 · 돌봄 · 공공 데이터',
@@ -114,8 +116,8 @@ ${body}
 {
   const H = 140, gap = 16, cw = (W - gap * 3) / 4;
   const items = [
-    [D.stats.find((s) => s.label.includes('실서비스')).value, '실서비스 프로젝트'],
-    [D.stats.find((s) => s.label.includes('AI')).value, 'AI 기능 탑재'],
+    [`${SERVICES}개`, 'AI 기능을 넣은 서비스'],
+    [`${SITES}개`, '랜딩 · 브랜드 사이트'],
     ['2년+', '개발 경력 (AI 에이전트 기반)'],
     [D.stats.find((s) => s.label.includes('강의')).value, '강의 · 출강'],
   ];

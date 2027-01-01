@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="김상우 — AI Agent · Full-Stack Developer" />
+<img src="assets/header.svg" width="100%" alt="AI Agent · Full-Stack Developer" />
 
-<img src="assets/typing.svg" width="100%" alt="12개 실서비스를 설계부터 배포·운영까지 / Next.js · TypeScript · Supabase · Flutter" />
+<img src="assets/typing.svg" width="100%" alt="AI 서비스 7개 · 랜딩 5개를 설계부터 배포·운영까지 / Next.js · TypeScript · Supabase · Flutter" />
 
 </div>
 
@@ -10,13 +10,13 @@
 
 ## 👋 About Me
 
-- 🏢 **AIU** 웹 개발 (2025.06 – 현재) — 의료·커머스·돌봄·공공 데이터 분야 실서비스 **12개** 개발
+- 🏢 **AIU** 웹 개발 (2025.06 – 현재) — 의료·커머스·돌봄·공공 데이터 분야 AI 서비스 **7개**, 랜딩·브랜드 사이트 **5개** 개발
 - 🤖 **Claude Code · Codex**로 설계·구현·검증을 나눠 맡기고, 결과는 테스트로 직접 확인합니다
 - 🔐 결제·소셜 로그인·푸시 알림·관리자까지 풀스택 구현, Vercel·Supabase 배포와 앱스토어 심사 대응
 - 🎓 동서대학교 클라우드융합학과 석사과정
 - 🎤 강의 · 출강 — RecallHub **n8n 업무 자동화** (2026.09) · 중앙에너비스 **실무 AI 활용** (2026.05)
 
-<img src="assets/stats.svg" width="100%" alt="실서비스 12개, AI 기능 탑재 7개, 개발 경력 2년+, 강의·출강 2회" />
+<img src="assets/stats.svg" width="100%" alt="AI 서비스 7개, 랜딩·브랜드 사이트 5개, 개발 경력 2년+, 강의·출강 2회" />
 
 ## 🛠 Tech Stack
 
