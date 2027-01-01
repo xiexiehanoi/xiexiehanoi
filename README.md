@@ -4,12 +4,6 @@
 
 <img src="assets/typing.svg" width="100%" alt="12개 실서비스를 설계부터 배포·운영까지 / Next.js · TypeScript · Supabase · Flutter" />
 
-<br/>
-
-<a href="https://kimsangwoo-resume.vercel.app"><img src="https://img.shields.io/badge/이력서_홈페이지-2450B8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="이력서 홈페이지" /></a>
-<a href="https://kimsangwoo-resume.vercel.app/files/career.pdf"><img src="https://img.shields.io/badge/경력기술서_PDF-0F9D8A?style=for-the-badge&logo=googledocs&logoColor=white" alt="경력기술서 PDF" /></a>
-<a href="https://kimsangwoo-resume.vercel.app/files/resume.pdf"><img src="https://img.shields.io/badge/이력서_PDF-6D28D9?style=for-the-badge&logo=readthedocs&logoColor=white" alt="이력서 PDF" /></a>
-
 </div>
 
 <br/>
