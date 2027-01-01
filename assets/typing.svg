@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="64" viewBox="0 0 840 64" role="img" aria-label="12개 실서비스를 설계부터 배포·운영까지 / Next.js · TypeScript · Supabase · Flutter / Claude Code·Codex로 만들고, 테스트로 검증합니다 / 의료 · 커머스 · 돌봄 · 공공 데이터">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1022"/><stop offset="1" stop-color="#16244d"/></linearGradient></defs>
+<style>text { font-family: 'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',system-ui,sans-serif; }</style>
+<rect width="840" height="64" rx="14" fill="url(#bg)"/>
+<rect x="0.5" y="0.5" width="839" height="63" rx="14" fill="none" stroke="#334155"/>
+<circle cx="26" cy="32" r="6" fill="#f87171"/><circle cx="46" cy="32" r="6" fill="#fbbf24"/><circle cx="66" cy="32" r="6" fill="#34d399"/>
+<text x="88" y="40" font-size="20" font-weight="800" fill="#60a5fa">❯</text>
+<clipPath id="c0"><rect x="112" y="0" height="64" width="0"><animate attributeName="width" calcMode="linear" dur="16.8s" repeatCount="indefinite" keyTimes="0;0.08;0.2;0.235;1" values="0.0;325.2;325.2;0.0;0.0"/></rect></clipPath>
+  <text x="112" y="40" font-size="20" font-weight="600" fill="#e2e8f0" clip-path="url(#c0)">12개 실서비스를 설계부터 배포·운영까지</text>
+  <rect y="22" width="10" height="24" rx="2" fill="#2dd4bf" opacity="0"><animate attributeName="x" dur="16.8s" repeatCount="indefinite" keyTimes="0;0.08;0.2;0.235;1" values="115.0;440.2;440.2;115.0;115.0"/><animate attributeName="opacity" dur="16.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.2375" values="1;0"/></rect>
+  <clipPath id="c1"><rect x="112" y="0" height="64" width="0"><animate attributeName="width" calcMode="linear" dur="16.8s" repeatCount="indefinite" keyTimes="0;0.25;0.33;0.45;0.485;1" values="0.0;0.0;346.6;346.6;0.0;0.0"/></rect></clipPath>
+  <text x="112" y="40" font-size="20" font-weight="600" fill="#e2e8f0" clip-path="url(#c1)">Next.js · TypeScript · Supabase · Flutter</text>
+  <rect y="22" width="10" height="24" rx="2" fill="#2dd4bf" opacity="0"><animate attributeName="x" dur="16.8s" repeatCount="indefinite" keyTimes="0;0.25;0.33;0.45;0.485;1" values="115.0;115.0;461.6;461.6;115.0;115.0"/><animate attributeName="opacity" dur="16.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.2500;0.4875" values="0;1;0"/></rect>
+  <clipPath id="c2"><rect x="112" y="0" height="64" width="0"><animate attributeName="width" calcMode="linear" dur="16.8s" repeatCount="indefinite" keyTimes="0;0.5;0.58;0.7;0.735;1" values="0.0;0.0;403.2;403.2;0.0;0.0"/></rect></clipPath>
+  <text x="112" y="40" font-size="20" font-weight="600" fill="#e2e8f0" clip-path="url(#c2)">Claude Code·Codex로 만들고, 테스트로 검증합니다</text>
+  <rect y="22" width="10" height="24" rx="2" fill="#2dd4bf" opacity="0"><animate attributeName="x" dur="16.8s" repeatCount="indefinite" keyTimes="0;0.5;0.58;0.7;0.735;1" values="115.0;115.0;518.2;518.2;115.0;115.0"/><animate attributeName="opacity" dur="16.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5000;0.7375" values="0;1;0"/></rect>
+  <clipPath id="c3"><rect x="112" y="0" height="64" width="0"><animate attributeName="width" calcMode="linear" dur="16.8s" repeatCount="indefinite" keyTimes="0;0.75;0.83;0.95;0.985;1" values="0.0;0.0;266.4;266.4;0.0;0.0"/></rect></clipPath>
+  <text x="112" y="40" font-size="20" font-weight="600" fill="#e2e8f0" clip-path="url(#c3)">의료 · 커머스 · 돌봄 · 공공 데이터</text>
+  <rect y="22" width="10" height="24" rx="2" fill="#2dd4bf" opacity="0"><animate attributeName="x" dur="16.8s" repeatCount="indefinite" keyTimes="0;0.75;0.83;0.95;0.985;1" values="115.0;115.0;381.4;381.4;115.0;115.0"/><animate attributeName="opacity" dur="16.8s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.7500;0.9875" values="0;1;0"/></rect>
+</svg>

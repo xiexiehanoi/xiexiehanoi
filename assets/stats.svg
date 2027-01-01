@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="140" viewBox="0 0 840 140" role="img" aria-label="12개 실서비스 프로젝트, 7개 AI 기능 탑재, 2년+ 개발 경력 (AI 에이전트 기반), 2회 강의 · 출강">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1022"/><stop offset="1" stop-color="#16244d"/></linearGradient><linearGradient id="num" x1="0" y1="0" x2="1" y2="0" spreadMethod="reflect">
+  <stop offset="0" stop-color="#60a5fa"/><stop offset="0.5" stop-color="#2dd4bf"/><stop offset="1" stop-color="#a78bfa"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="-0.5 0;0.5 0;-0.5 0" dur="8s" repeatCount="indefinite"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b82f6" stop-opacity=".8"/><stop offset="1" stop-color="#8b5cf6" stop-opacity=".3"/></linearGradient>
+  <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <clipPath id="cards"><rect x="0" y="10" width="198" height="120" rx="16"/><rect x="214" y="10" width="198" height="120" rx="16"/><rect x="428" y="10" width="198" height="120" rx="16"/><rect x="642" y="10" width="198" height="120" rx="16"/></clipPath>
+</defs>
+<style>
+  text { font-family: 'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',system-ui,sans-serif; }
+  @keyframes up { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  .a { animation: up .8s cubic-bezier(.2,.7,.2,1) both; }
+</style>
+  <g class="a" style="animation-delay:0.00s">
+    <rect x="0.5" y="10.5" width="197" height="119" rx="16" fill="url(#bg)" stroke="url(#edge)"/>
+    <text x="24" y="74" font-size="40" font-weight="800" fill="url(#num)">12개</text>
+    <text x="24" y="104" font-size="14" fill="#94a3b8">실서비스 프로젝트</text>
+  </g>
+  <g class="a" style="animation-delay:0.12s">
+    <rect x="214.5" y="10.5" width="197" height="119" rx="16" fill="url(#bg)" stroke="url(#edge)"/>
+    <text x="238" y="74" font-size="40" font-weight="800" fill="url(#num)">7개</text>
+    <text x="238" y="104" font-size="14" fill="#94a3b8">AI 기능 탑재</text>
+  </g>
+  <g class="a" style="animation-delay:0.24s">
+    <rect x="428.5" y="10.5" width="197" height="119" rx="16" fill="url(#bg)" stroke="url(#edge)"/>
+    <text x="452" y="74" font-size="40" font-weight="800" fill="url(#num)">2년+</text>
+    <text x="452" y="104" font-size="14" fill="#94a3b8">개발 경력 (AI 에이전트 기반)</text>
+  </g>
+  <g class="a" style="animation-delay:0.36s">
+    <rect x="642.5" y="10.5" width="197" height="119" rx="16" fill="url(#bg)" stroke="url(#edge)"/>
+    <text x="666" y="74" font-size="40" font-weight="800" fill="url(#num)">2회</text>
+    <text x="666" y="104" font-size="14" fill="#94a3b8">강의 · 출강</text>
+  </g>
+<g clip-path="url(#cards)"><rect x="-300" y="0" width="240" height="140" fill="url(#shine)" transform="skewX(-20)"><animate attributeName="x" values="-300;1040" dur="4.5s" begin="1s" repeatCount="indefinite"/></rect></g>
+</svg>
