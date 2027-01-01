@@ -164,10 +164,11 @@ ${body}
   }
   const rows = ps.map((p, i) => {
     const y = top + i * rowH, x = mx(p.a), x2 = p.b === null ? RX : mx(p.b + 1), w = Math.max(x2 - x, 8);
-    const begin = (0.25 + i * 0.09).toFixed(2);
+    // 기본 너비는 최종값(애니메이션을 못 그리는 곳에서도 막대가 보이게), 재생 시 0부터 차례로 자란다
+    const delay = 0.25 + i * 0.09, dur = delay + 0.8, k = (delay / dur).toFixed(3);
     const dot = p.b === null ? `<circle cx="${(x + w).toFixed(1)}" cy="${y + 10}" r="5" fill="#2dd4bf"><animate attributeName="r" values="4;8;4" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.35;1" dur="1.6s" repeatCount="indefinite"/></circle>` : '';
     return `<text x="28" y="${y + 15}" font-size="13" font-weight="600" fill="#cbd5e1">${esc(p.t)}</text>
-  <rect x="${x.toFixed(1)}" y="${y + 3}" height="14" rx="7" width="0" fill="url(#bar)"><animate attributeName="width" from="0" to="${w.toFixed(1)}" dur=".8s" begin="${begin}s" fill="freeze" calcMode="spline" keySplines=".2 .7 .2 1" keyTimes="0;1"/></rect>${dot}`;
+  <rect x="${x.toFixed(1)}" y="${y + 3}" height="14" rx="7" width="${w.toFixed(1)}" fill="url(#bar)"><animate attributeName="width" values="0;0;${w.toFixed(1)}" keyTimes="0;${k};1" dur="${dur.toFixed(2)}s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .7 .2 1"/></rect>${dot}`;
   }).join('\n  ');
   save('timeline.svg', `
 <svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="프로젝트 타임라인">
