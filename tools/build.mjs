@@ -144,47 +144,7 @@ ${body}
 </svg>`);
 }
 
-// 4. 프로젝트 타임라인: 막대가 차례로 자라고, 진행 중인 프로젝트는 끝점이 깜빡인다
-{
-  const ym = (t) => { const [y, m] = t.split('.').map(Number); return y * 12 + m - 1; };
-  const ps = D.projects.map((p) => {
-    const parts = p.period.match(/\d{4}\.\d{2}/g);
-    return { t: p.title, a: ym(parts[0]), b: /현재/.test(p.period) ? null : ym(parts[parts.length - 1]) };
-  });
-  const start = Math.min(...ps.map((p) => p.a));
-  const last = Math.max(...ps.map((p) => p.b ?? 0)) + 1;
-  const months = last - start + 1;
-  const LX = 190, RX = W - 28, top = 64, rowH = 28, H = top + ps.length * rowH + 20;
-  const mx = (m) => LX + ((m - start) / months) * (RX - LX);
-  const grid = [];
-  for (let m = start; m <= start + months; m++) {
-    const mm = (m % 12) + 1, yy = Math.floor(m / 12) % 100;
-    grid.push(`<line x1="${mx(m).toFixed(1)}" y1="${top - 8}" x2="${mx(m).toFixed(1)}" y2="${H - 16}" stroke="#1e293b"/>`);
-    if (m < start + months && (mm === 1 || m === start || (m - start) % 3 === 0)) grid.push(`<text x="${(mx(m) + 4).toFixed(1)}" y="${top - 14}" font-size="11" fill="#64748b">${mm === 1 || m === start ? `${yy}.${String(mm).padStart(2, '0')}` : mm}</text>`);
-  }
-  const rows = ps.map((p, i) => {
-    const y = top + i * rowH, x = mx(p.a), x2 = p.b === null ? RX : mx(p.b + 1), w = Math.max(x2 - x, 8);
-    // 기본 너비는 최종값(애니메이션을 못 그리는 곳에서도 막대가 보이게), 재생 시 0부터 차례로 자란다
-    const delay = 0.25 + i * 0.09, dur = delay + 0.8, k = (delay / dur).toFixed(3);
-    const dot = p.b === null ? `<circle cx="${(x + w).toFixed(1)}" cy="${y + 10}" r="5" fill="#2dd4bf"><animate attributeName="r" values="4;8;4" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.35;1" dur="1.6s" repeatCount="indefinite"/></circle>` : '';
-    return `<text x="28" y="${y + 15}" font-size="13" font-weight="600" fill="#cbd5e1">${esc(p.t)}</text>
-  <rect x="${x.toFixed(1)}" y="${y + 3}" height="14" rx="7" width="${w.toFixed(1)}" fill="url(#bar)"><animate attributeName="width" values="0;0;${w.toFixed(1)}" keyTimes="0;${k};1" dur="${dur.toFixed(2)}s" fill="freeze" calcMode="spline" keySplines="0 0 1 1;.2 .7 .2 1"/></rect>${dot}`;
-  }).join('\n  ');
-  save('timeline.svg', `
-<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="프로젝트 타임라인">
-<defs>${BG}
-  <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
-</defs>
-<style>text { font-family: ${FONT}; }</style>
-<rect width="${W}" height="${H}" rx="18" fill="url(#bg)"/>
-<text x="28" y="34" font-size="15" font-weight="800" letter-spacing="2" fill="#93c5fd">PROJECT TIMELINE</text>
-<text x="${RX}" y="34" font-size="12" fill="#64748b" text-anchor="end">최신순 · 실서비스 ${ps.length}개</text>
-  ${grid.join('')}
-  ${rows}
-</svg>`);
-}
-
-// 5. 바닥: 다른 카드와 같은 어두운 카드 안에서 물결이 흐른다
+// 4. 바닥: 다른 카드와 같은 어두운 카드 안에서 물결이 흐른다
 {
   const H = 96;
   const d = (y, amp) => { let s = `M 0 ${y} `; for (let x = 0; x < W * 2; x += 420) s += `Q ${x + 105} ${y - amp} ${x + 210} ${y} T ${x + 420} ${y} `; return s + `L ${W * 2} ${H} L 0 ${H} Z`; };

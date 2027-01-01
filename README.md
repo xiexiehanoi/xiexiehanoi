@@ -24,25 +24,6 @@
 
 <img src="assets/stats.svg" width="100%" alt="실서비스 12개, AI 기능 탑재 7개, 개발 경력 2년+, 강의·출강 2회" />
 
-## 🚀 Featured Projects
-
-| 프로젝트 | 한 줄 소개 | 핵심 성과 | 링크 |
-| :-- | :-- | :-- | :-- |
-| **IAN ON** | 기업용 AI 에이전트 플랫폼 | 디자인 개편 174개 화면 구현 | [demo.ian-on.com](https://demo.ian-on.com) |
-| **웰고잉 AI 케어노트** | 돌봄 기록 앱과 관리자 웹 (Flutter) | DB 복원 후에도 돌봄 기록 유실 방지 | 비공개 |
-| **앳픽 (at-pick)** | AI 피부 진단 뷰티 커머스 | 중복 환불을 구조적으로 차단 | [at-pick.com](https://www.at-pick.com) |
-| **메디사이트** | 고려대학교의료원 AI 상처 원격진료 | 휴대폰에서 도는 AI 상처 분석 | 비공개 |
-| **RecallHub** | 해외 리콜 데이터 수집 플랫폼 (n8n) | 작업 큐로 처리 멈춤 장애 해결 | 비공개 |
-| **IAN ON 랜딩·매뉴얼** | 스크롤 영상 랜딩과 3개 언어 문서 | 첫 화면 표시 20% 단축 | [ian-on.com](https://www.ian-on.com) |
-| **KBS미디어캠프** | 모집 랜딩 리뉴얼과 관리자 CMS | 재배포 없이 운영자가 직접 고치는 CMS | [kbsmedia.camp](https://kbsmedia.camp) |
-| **AIU 홈페이지** | 회사 브랜드 사이트 | 접근성·성능 개선과 자동 테스트 | [aiu.studio](https://aiu.studio) |
-| **ign8t** | 서비스 랜딩 리디자인 | 기존 CSS 약 3,950줄을 걷어내고 재구축 | [ign8t.com](https://www.ign8t.com) |
-| **GBD GREENBEAN** | B2B 생두 도매 쇼핑몰 | 배송 조회·견적서 장애 해결 | [gbdgreenbean.com](https://www.gbdgreenbean.com) |
-| **ATC Korea** | 베트남·한국 유학 플랫폼 | AI 사업자등록증 인식으로 유학원 자동 인증 | 비공개 |
-| **EDUM** | 에듀테크 Web3 프로젝트 랜딩 | 기사 URL만으로 뉴스 추가, 약 1분 뒤 반영 | [edum.io](https://www.edum.io) |
-
-<img src="assets/timeline.svg" width="100%" alt="프로젝트 타임라인" />
-
 ## 🛠 Tech Stack
 
 **Frontend**<br/>
